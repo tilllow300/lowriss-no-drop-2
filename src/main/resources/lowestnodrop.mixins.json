@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "de.lowestnodrop.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "InteractionManagerMixin",
+    "HandledScreenMixin",
+    "HandledScreenAccessor"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

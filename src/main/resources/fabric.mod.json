@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lowestnodrop",
+  "version": "${version}",
+  "name": "Lowriss No Drop",
+  "description": "Schuetzt wichtige Items (Elytra, Mace, Netherite-Ruestung ...) vor versehentlichem Droppen. Schloss im Inventar, Menue mit Designs.",
+  "authors": ["du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["de.lowestnodrop.LndClient"] },
+  "mixins": ["lowestnodrop.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

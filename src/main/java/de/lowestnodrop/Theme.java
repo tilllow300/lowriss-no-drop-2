@@ -71,6 +71,10 @@ public enum Theme {
         }
 
         // Rahmen
-        ctx.drawBorder(x, y, w, h, alpha(accent, 200));
+        int bc = alpha(accent, 200);
+ctx.fill(x, y, x + w, y + 1, bc);
+ctx.fill(x, y + h - 1, x + w, y + h, bc);
+ctx.fill(x, y + 1, x + 1, y + h - 1, bc);
+ctx.fill(x + w - 1, y + 1, x + w, y + h - 1, bc);
     }
 }
